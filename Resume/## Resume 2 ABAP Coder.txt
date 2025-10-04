@@ -1,0 +1,54 @@
+## Resume 2: ABAP Coder
+
+### Ranjit Pandey
+
+**SAP ABAP Coder**
+**Contact:** (555) 987-6543 | **Email:** name.email@example.com | **LinkedIn:** [linkedin.com/in/applicantprofile](https://www.google.com/search?q=https://linkedin.com/in/applicantprofile)
+
+### Summary
+
+Dedicated and results-driven **SAP ABAP Coder** with **5 years of experience** in developing, enhancing, and maintaining custom solutions within the SAP ecosystem. Expertise in **classical and object-oriented ABAP**, **HANA-specific coding (AMDP, CDS Views)**, and functional knowledge of key modules like **SAP SD, MM, and FI**. A proven ability to translate complex business needs into efficient and robust technical solutions.
+
+-----
+
+### Technical Skills
+
+| Category | Skills |
+| :--- | :--- |
+| **Languages** | **ABAP**, Object-Oriented ABAP, SQL Script |
+| **SAP Technologies** | **SAP ECC/S/4HANA**, **SAP Fiori/UI5** (basic exposure), Workflow, Smart Forms, Adobe Forms |
+| **Core ABAP** | **Reports (Classical & ALV)**, Module Pool Programming, **Function Modules**, BAPIs, BADIs, User Exits, **Data Dictionary** |
+| **Performance** | **CDS Views**, **AMDP**, Performance Tuning, Code Inspector |
+| **Integration** | ALE/IDOCs, RFC |
+
+-----
+
+### Professional Experience
+
+#### **ABAP Consultant**
+
+**Global Tech Partners (GTP),** City, State | *October 2020 – Present*
+
+  * Developed and enhanced custom **ABAP reports** (Classical and ALV Grid) and **Module Pool** programs across **SAP SD** and **MM** modules.
+  * Implemented over **50 enhancements** using **BADIs and User Exits** to customize standard SAP behavior without modifying core code.
+  * Designed and built performance-optimized solutions utilizing **CDS Views and AMDP** on an S/4HANA landscape, improving data retrieval speed by **25%**.
+  * Developed complex data migration programs using **LSMW** and created interfaces for external systems using **ALE/IDOCs** and **RFCs**.
+  * Worked closely with functional consultants to gather requirements and provide technical specifications for new developments.
+
+#### **Junior ABAP Developer**
+
+**Enterprise Solutions Inc.,** City, State | *October 2018 – September 2020*
+
+  * Assisted in the full lifecycle development of custom SAP applications, primarily focusing on **SAP FI** and **CO** modules.
+  * Created and modified **Smart Forms and Adobe Forms** for purchase orders and invoices.
+  * Debugged and resolved production support issues for existing ABAP programs, ensuring business continuity.
+  * Gained foundational knowledge in the SAP Data Dictionary, including creating custom tables, structures, and data elements.
+
+-----
+
+### Education
+
+**Master of Computer Applications (MCA)**
+*University Name,* City, State | *Graduation Year: 2018*
+
+-----

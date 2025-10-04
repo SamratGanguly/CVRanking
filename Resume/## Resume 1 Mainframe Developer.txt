@@ -1,0 +1,56 @@
+## Resume 1: Mainframe Developer
+
+### Samrat Ganguly
+
+**Mainframe Developer**
+**Contact:** (555) 123-4567 | **Email:** name.email@example.com | **LinkedIn:** [linkedin.com/in/applicantprofile](https://www.google.com/search?q=https://linkedin.com/in/applicantprofile)
+
+### Summary
+
+Highly motivated and results-oriented **Mainframe Developer** with **5 years of professional experience** in designing, developing, testing, and maintaining mission-critical applications on the IBM Z/OS platform. Proven expertise in **COBOL, JCL, DB2, VSAM, and CICS**. Seeking to leverage technical skills and business acumen to drive system efficiency and reliability.
+
+-----
+
+### Technical Skills
+
+| Category | Skills |
+| :--- | :--- |
+| **Languages** | **COBOL**, JCL, REXX, PL/I |
+| **Databases** | **DB2**, SQL, VSAM, IMS DB |
+| **Operating System** | **IBM z/OS** |
+| **Tools/Utilities** | **CICS**, **TSO/ISPF**, File-AID, Abend-AID, SPUFI, DFSORT |
+| **Source Control** | Endevor, ChangeMan |
+
+-----
+
+### Professional Experience
+
+#### **Senior Mainframe Developer**
+
+**TechCorp Solutions,** City, State | *October 2020 – Present*
+
+  * Led the maintenance and enhancement of high-volume financial transaction processing systems, ensuring **99.9% uptime**.
+  * Developed new modules and modified existing COBOL programs based on detailed business requirements, resulting in a **15% reduction in processing time**.
+  * Wrote and optimized complex **JCL procedures** to manage batch processing streams and system utilities.
+  * Designed and implemented database changes in **DB2** and restructured **VSAM** files to improve data access efficiency.
+  * Provided Level 3 support for production issues, including debugging and resolving complex system abends using **Abend-AID**.
+  * Managed code deployment and version control using **Endevor**.
+
+#### **Mainframe Trainee/Developer**
+
+**Innovate Systems,** City, State | *October 2018 – September 2020*
+
+  * Participated in the full Software Development Life Cycle (SDLC) for an insurance application.
+  * Wrote simple to moderately complex COBOL and CICS programs under supervision.
+  * Assisted in unit testing, system integration testing (SIT), and user acceptance testing (UAT).
+  * Monitored and maintained daily batch jobs, ensuring successful completion and timely resolution of errors.
+
+-----
+
+### Education
+
+**Bachelor of Technology (B.Tech) in Computer Science**
+*University Name,* City, State | *Graduation Year: 2018*
+
+-----
+
